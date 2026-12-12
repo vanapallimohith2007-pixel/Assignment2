@@ -1,0 +1,21 @@
+Customer_ID,Name,Age,Gender,City,Purchase_Amount,Signup_Date
+C001,Aarav,22,Male,Hyderabad,1500,2024-01-15
+C002, Diya ,25,Female,Vijayawada,"2,500",15/02/2024
+C003,Rohan,,male, hyderabad ,1800,2024/03/10
+C004,Meera,28,Female,Vizag,2200,2024-04-05
+C005,Ishaan,31,Male,Vijayawada,,05-05-2024
+C006,Anaya,24,F,Hyderabad,1750,2024-06-12
+C007,Kabir,27,Male,Vizag,99999,2024-07-20
+C008,Sara,29,Female,Vijayawada,3100,2024-08-18
+C009,Vikram,35,M,Hyderabad,2700,2024-09-02
+C010,Nisha,23,Female, Vizag ,1600,not-a-date
+C011,Arjun,26,Male,Hyderabad,2100,2024-11-11
+C012,Tara,30,,Vijayawada,1900,2024-12-01
+C013,Aarav,22,Male,Hyderabad,1500,2024-01-15
+C014,Manu,150,Male,Vizag,2400,2025-01-08
+C015,Pooja,27,Female,Hyderabad,3200,2025-02-14
+C016,Dev,21,Male,Vijayawada,1250,2025-03-19
+C017,Ira,26,Female,Vizag,2050,2025-04-22
+C018,Neil,32,Male,Hyderabad,2800,2025-05-30
+C019,Riya,24,Female,Vijayawada,1750,2025-06-16
+C020,Sam,29,Male,Vizag,2300,2025-07-09
